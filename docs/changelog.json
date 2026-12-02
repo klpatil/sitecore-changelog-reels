@@ -1,5 +1,23 @@
 [
   {
+    "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+    "product": "SitecoreAI",
+    "title": "Expand beyond the website with new properties in SitecoreAI",
+    "link": "https://doc.sitecore.com/changelog/sitecoreai/02122026/expand-beyond-the-website-with-new-properties-in-sitecoreai",
+    "enclosure": "https://media.sitecorecloud.io/api/media/v2/delivery/460225bb-ee52-473a-0712-08de2910c970/882dbac2-80d0-435e-9768-b0c62116842a?transform=true",
+    "summary": "1. Sitecore introduces new properties in SitecoreAI for managing digital experiences across Web Headless, mobile apps, and kiosks from a single workspace, enhancing analytics and personalization capabilities. ",
+    "impact": "2. This update is significant as it allows brands to optimize and monitor customer engagement across diverse platforms, streamlining their digital strategy beyond traditional websites."
+  },
+  {
+    "date": "Tue, 01 Dec 2026 00:00:00 GMT",
+    "product": "SitecoreAI",
+    "title": "Updated: Action needed: API key authorization will become mandatory for Sitecore Search and Events APIs (US and APSE2) ",
+    "link": "https://doc.sitecore.com/changelog/search/01122026/updated%3a-action-needed%3a-api-key-authorization-will-become-mandatory-for-sitecore-search-and-events-apis-(us-and-apse2)-",
+    "enclosure": null,
+    "summary": "**Summary:** Starting February 24, 2027, Sitecore Search and Events APIs in the US and APSE2 regions will require API key authorization, similar to the existing requirement in the EUC1 region. ",
+    "impact": "**Why it matters:** Integrations must be updated to include valid API keys to avoid requests being rejected with HTTP 401 Unauthorized, ensuring continued access to essential API functionalities."
+  },
+  {
     "date": "Fri, 27 Nov 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "Better control over content drafts and comments",
