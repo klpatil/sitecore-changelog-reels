@@ -2,6 +2,33 @@
   {
     "date": "Wed, 02 Dec 2026 00:00:00 GMT",
     "product": "SitecoreAI",
+    "title": "Resolved issue in Content Hub for December 2, 2026",
+    "link": "https://doc.sitecore.com/changelog/content-hub/02122026/resolved-issue-in-content-hub-for-december-2%2c-2026",
+    "enclosure": null,
+    "summary": "1. Sitecore resolved a package export failure due to a Redis timeout issue in Content Hub.  ",
+    "impact": "2. This fix enhances the reliability of the export process, ensuring smoother content management operations."
+  },
+  {
+    "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+    "product": "SitecoreAI",
+    "title": "SitecoreAI Sites API adds channel copying, thumbnails, and favorites",
+    "link": "https://doc.sitecore.com/changelog/sitecoreai/02122026/sitecoreai-sites-api-adds-channel-copying%2c-thumbnails%2c-and-favorites",
+    "enclosure": null,
+    "summary": "1. The SitecoreAI Sites API now offers enhanced functionalities, including channel copying, thumbnail uploads, and favorites management.  ",
+    "impact": "2. These updates streamline channel management, improving user experience by allowing easier organization and accessibility of channels."
+  },
+  {
+    "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+    "product": "SitecoreAI",
+    "title": "SitecoreAI base image release 1.13.3\n",
+    "link": "https://doc.sitecore.com/changelog/sitecoreai/02122026/sitecoreai-base-image-release-1.13.3%0a",
+    "enclosure": null,
+    "summary": "1. SitecoreAI base image release 1.13.3 introduces theme information integration via Experience Edge, improved signal tracking in Edge Connector, and resolves performance issues with dictionary management.  ",
+    "impact": "2. This update enhances user experience by providing better theme delivery through APIs and optimizing dictionary operations, ensuring smoother site management and content editing."
+  },
+  {
+    "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+    "product": "SitecoreAI",
     "title": "Expand beyond the website with new properties in SitecoreAI",
     "link": "https://doc.sitecore.com/changelog/sitecoreai/02122026/expand-beyond-the-website-with-new-properties-in-sitecoreai",
     "enclosure": "https://media.sitecorecloud.io/api/media/v2/delivery/460225bb-ee52-473a-0712-08de2910c970/882dbac2-80d0-435e-9768-b0c62116842a?transform=true",
