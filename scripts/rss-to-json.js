@@ -1,6 +1,7 @@
 import Parser from "rss-parser";
 import fs from "fs";
 import OpenAI from "openai";
+import { changelogKey, indexByKey, mergeOlderEntries } from "./changelog-key.js";
 
 //const parser = new Parser();
 
@@ -14,7 +15,7 @@ const openai = new OpenAI({
   apiKey: process.env.OPENAI_API_KEY
 });
 
-const RSS_URL = "https://developers.sitecore.com/changelog/rss.xml";
+const RSS_URL = "https://doc.sitecore.com/changelog/rss.xml";
 const OUTPUT = "docs/changelog.json";
 const META = "docs/meta.json";
 
@@ -40,10 +41,8 @@ if (fs.existsSync(OUTPUT)) {
 }
 
 
-// Index existing items by link
-const existingMap = Object.fromEntries(
-  existing.map(i => [i.link, i])
-);
+// Index existing items by changelog path, whatever the host
+const existingMap = indexByKey(existing);
 
 //const feed = await parser.parseURL(RSS_URL);
 
@@ -62,8 +61,9 @@ let aiCalls = 0;
 
 for (const item of feed.items.slice(0, 30)) {
   // Already summarized → reuse
-  if (existingMap[item.link]) {
-    results.push(existingMap[item.link]);
+  const reused = existingMap.get(changelogKey(item.link));
+  if (reused) {
+    results.push(reused);
     continue;
   }
 
@@ -100,12 +100,7 @@ Description: ${item.contentSnippet}
 }
 
 // Merge with old entries that are no longer in the RSS feed
-const currentLinks = new Set(results.map(r => r.link));
-for (const oldEntry of existing) {
-  if (!currentLinks.has(oldEntry.link)) {
-    results.push(oldEntry);
-  }
-}
+results.push(...mergeOlderEntries(results, existing));
 
 // Sort newest first
 results.sort((a, b) => new Date(b.date) - new Date(a.date));
