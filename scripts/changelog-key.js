@@ -91,3 +91,8 @@ export function cleanEntries(entries) {
   const winners = new Set(indexByKey(resolved).values());
   return resolved.filter(entry => winners.has(entry));
 }
+
+// True when the new changelog.json text differs from the previous (null = none)
+export function changelogChanged(previousText, nextText) {
+  return (previousText ?? "") !== nextText;
+}
