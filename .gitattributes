@@ -1,0 +1,3 @@
+# Factory scripts run under bash/python on POSIX; CRLF breaks shebangs and set -o.
+*.sh text eol=lf
+factory/bin/* text eol=lf
