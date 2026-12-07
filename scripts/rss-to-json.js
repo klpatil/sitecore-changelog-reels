@@ -2,6 +2,7 @@ import Parser from "rss-parser";
 import fs from "fs";
 import OpenAI from "openai";
 import {
+  changelogChanged,
   changelogKey,
   cleanEntries,
   indexByKey,
@@ -33,10 +34,13 @@ if (fs.existsSync(OUTPUT)) {
 
 
 let existing = [];
+// Exact file text before this run, to tell whether the data changed
+let previousText = "";
 
 if (fs.existsSync(OUTPUT)) {
   try {
-    const raw = fs.readFileSync(OUTPUT, "utf-8").trim();
+    previousText = fs.readFileSync(OUTPUT, "utf-8");
+    const raw = previousText.trim();
     if (raw) {
       existing = JSON.parse(raw);
     }
@@ -128,20 +132,26 @@ results.push(...mergeOlderEntries(results, existing));
 // Sort newest first
 results.sort((a, b) => new Date(b.date) - new Date(a.date));
 
-// Save changelog
-fs.writeFileSync(OUTPUT, JSON.stringify(results, null, 2));
+const nextText = JSON.stringify(results, null, 2);
 
-// Save meta info
-fs.writeFileSync(
-  META,
-  JSON.stringify(
-    {
-      lastUpdated: new Date().toISOString(),
-      aiCalls
-    },
-    null,
-    2
-  )
-);
+if (changelogChanged(previousText, nextText)) {
+  // Save changelog
+  fs.writeFileSync(OUTPUT, nextText);
+
+  // Save meta info
+  fs.writeFileSync(
+    META,
+    JSON.stringify(
+      {
+        lastUpdated: new Date().toISOString(),
+        aiCalls
+      },
+      null,
+      2
+    )
+  );
+} else {
+  console.log("Changelog unchanged, meta.json left as is");
+}
 
 console.log(`AI calls this run: ${aiCalls}`);
