@@ -14,8 +14,10 @@ official Sitecore changelog. See `README.md` for the product overview.
   `OPENAI_API_KEY`.
 - `scripts/changelog-key.js`: side-effect-free helpers that match changelog
   entries across `developers.sitecore.com` and `doc.sitecore.com` by their
-  changelog path, preferring the `doc.sitecore.com` entry. Safe to import
-  offline.
+  changelog path, preferring the `doc.sitecore.com` entry. It also normalizes
+  links (`normalizeLink`: resolves object links, collapses `//`, strips `%0a`)
+  and cleans and dedupes entry lists (`cleanEntries`); `rss-to-json.js` uses
+  both before matching and storing. Safe to import offline.
 - `.github/workflows/update-changelog.yml`: runs that script every 12 hours and
   commits the result to `main`.
 
