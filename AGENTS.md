@@ -8,9 +8,14 @@ official Sitecore changelog. See `README.md` for the product overview.
 - `docs/`: the site, served as is by GitHub Pages (no build step).
   `index.html`, `styles.css`, `app.js`, plus the data it loads:
   `changelog.json` (items with AI summaries) and `meta.json` (last update).
-- `scripts/rss-to-json.js`: fetches the Sitecore RSS feed, summarizes new items
-  with OpenAI, and writes `docs/changelog.json` and `docs/meta.json`. Needs
-  network and `OPENAI_API_KEY`.
+- `scripts/rss-to-json.js`: fetches the Sitecore changelog RSS feed from
+  `doc.sitecore.com`, summarizes new items with OpenAI, and writes
+  `docs/changelog.json` and `docs/meta.json`. Needs network and
+  `OPENAI_API_KEY`.
+- `scripts/changelog-key.js`: side-effect-free helpers that match changelog
+  entries across `developers.sitecore.com` and `doc.sitecore.com` by their
+  changelog path, preferring the `doc.sitecore.com` entry. Safe to import
+  offline.
 - `.github/workflows/update-changelog.yml`: runs that script every 12 hours and
   commits the result to `main`.
 
