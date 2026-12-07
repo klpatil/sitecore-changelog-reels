@@ -139,7 +139,7 @@ function syncBookmarkBtn() {
 
 // Sync inline card-act bookmark button for a given card
 function syncCardActBookmark(id) {
-  const btn = feedEl.querySelector(`.card-act[data-action="bookmark"][data-id="${CSS.escape(id)}"]`);
+  const btn = [...feedEl.querySelectorAll('.card-act[data-action="bookmark"]')].find(b => b.dataset.id === id);
   if (btn) btn.classList.toggle('act-saved', isSaved(id));
 }
 
@@ -163,9 +163,15 @@ function handleBookmark(item, id) {
   toast(bookmarks[id] ? 'Saved' : 'Removed');
 }
 
+// Only absolute http(s) links may be opened or shared
+function isWebLink(link) {
+  try { return ['http:', 'https:'].includes(new URL(link).protocol); }
+  catch { return false; }
+}
+
 async function handleShare(item) {
   const link = item?.link?.trim();
-  if (!link) return;
+  if (!link || !isWebLink(link)) return;
   if (navigator.share) {
     try { await navigator.share({ title: item.title, url: link }); return; }
     catch { /* dismissed */ }
@@ -178,7 +184,7 @@ async function handleShare(item) {
 
 function handleOpen(item) {
   const link = item?.link?.trim();
-  if (link) window.open(link, '_blank', 'noopener');
+  if (link && isWebLink(link)) window.open(link, '_blank', 'noopener');
 }
 
 // ─────────────────────────────────────────────
@@ -288,31 +294,34 @@ function buildCard(item, index, total) {
   sumBlock.className = 'info-block';
   sumBlock.innerHTML = `
     <span class="info-tag">AI Summary</span>
-    <p class="info-text">${summary || '—'}</p>
+    <p class="info-text"></p>
   `;
+  sumBlock.querySelector('.info-text').textContent = summary || '—';
 
   // Why it matters
   const impBlock = document.createElement('div');
   impBlock.className = 'info-block';
   impBlock.innerHTML = `
     <span class="info-tag impact">Why it matters</span>
-    <p class="info-text">${impact || '—'}</p>
+    <p class="info-text"></p>
   `;
+  impBlock.querySelector('.info-text').textContent = impact || '—';
 
   // Inline actions (visible only on desktop via CSS)
   const actions = document.createElement('div');
   actions.className = 'card-actions';
   actions.innerHTML = `
-    <button class="card-act ${isSaved(id) ? 'act-saved' : ''}" data-action="bookmark" data-id="${id}">
+    <button class="card-act ${isSaved(id) ? 'act-saved' : ''}" data-action="bookmark">
       ${SVG.heart}<span>Save</span>
     </button>
-    <button class="card-act" data-action="share" data-id="${id}">
+    <button class="card-act" data-action="share">
       ${SVG.share}<span>Share</span>
     </button>
-    <button class="card-act" data-action="open" data-id="${id}">
+    <button class="card-act" data-action="open">
       ${SVG.open}<span>Read more</span>
     </button>
   `;
+  actions.querySelectorAll('.card-act').forEach(btn => { btn.dataset.id = id; });
 
   body.appendChild(meta);
   body.appendChild(title);
@@ -379,13 +388,14 @@ function render(data) {
 
   if (!items.length) {
     const emptyMsg = state.searchQuery
-      ? `No results for "<strong>${state.searchQuery}</strong>"`
+      ? 'No results for "<strong></strong>"'
       : 'No updates found for this filter.';
     feedEl.innerHTML = `
       <div class="empty-state">
         <p class="empty-title">No results</p>
         <p>${emptyMsg}</p>
       </div>`;
+    if (state.searchQuery) feedEl.querySelector('.empty-state strong').textContent = state.searchQuery;
     hideSkeleton();
     feedEl.hidden = false;
     return;
