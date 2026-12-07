@@ -29,7 +29,7 @@ rewrites published data.
 The site is static. Serve `docs/` on any port:
 
 ```bash
-python -m http.server <port> --directory docs
+python3 -m http.server <port> --directory docs
 ```
 
 Then open `http://localhost:<port>/`. (`npx live-server docs --port=<port>
@@ -52,3 +52,18 @@ open http://localhost:8000/dashboard.html.
 Each job works in its own git worktree, a full checkout of the repo at
 `.worktrees/<job-id>` (gitignored). A tool run from the repo root that doesn't
 read `.gitignore` sees those copies too; exclude `.worktrees/` in its config.
+
+### On Windows
+
+The factory runs natively under Git for Windows, with Claude Code using Git
+Bash:
+
+- `python3` must resolve to a real Python 3.10+, not the Microsoft Store stub.
+  Either turn off the `python3.exe` App execution alias and add a `python3`
+  copy, or put a shim on PATH, e.g. `~/bin/python3` containing
+  `#!/bin/sh` and `exec python "$@"`.
+- `factory/bin/*` rerun themselves in Python's UTF-8 mode, lock with `msvcrt`
+  instead of `fcntl`, and run `checks.sh` with Git Bash rather than
+  `C:\Windows\System32\bash.exe` (the WSL launcher).
+- Stop a dev server by port with `netstat -ano | grep LISTENING | grep ":<port> "`
+  and `taskkill //PID <pid> //F`.
