@@ -44,7 +44,7 @@ every `agent-browser` call, so other jobs' reviewers never drive your browser.
 Don't sign in or submit forms. When you're done, run
 `agent-browser --session <job-id>-ui close` and stop the dev server. Stop only
 the server you started, by the PID listening on your port
-(`lsof -tiTCP:<port> -sTCP:LISTEN`); other jobs run dev servers too, so
+(`lsof -tiTCP:<port> -sTCP:LISTEN`; on Windows, find it with `netstat -ano | grep LISTENING | grep ":<port> "` and stop it with `taskkill //PID <pid> //F`); other jobs run dev servers too, so
 never kill by process name.
 
 ## What to look for

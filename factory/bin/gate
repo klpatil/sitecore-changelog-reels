@@ -14,10 +14,16 @@ branch modifies or deletes a file matching config.json `protected_paths`
 
 import fnmatch
 import json
+import os
+import shutil
 import subprocess
 import sys
 import time
 from pathlib import Path
+
+# Windows: Python's default encoding there isn't UTF-8; rerun in UTF-8 mode.
+if os.name == "nt" and not sys.flags.utf8_mode:
+    sys.exit(subprocess.run([sys.executable, "-X", "utf8", *sys.argv]).returncode)
 
 REPO = Path(__file__).resolve().parents[2]
 FACTORY = REPO / "factory"
@@ -52,9 +58,20 @@ def protected_changes(worktree):
     return hits
 
 
+def bash():
+    """bash to run checks.sh with. On Windows, skip System32's WSL launcher,
+    which Windows would otherwise find before Git Bash."""
+    if os.name != "nt":
+        return "bash"
+    for path in (shutil.which("bash"), r"C:\Program Files\Git\bin\bash.exe"):
+        if path and "system32" not in path.lower() and Path(path).exists():
+            return path
+    die("no Git Bash found; install Git for Windows")
+
+
 def run_checks(worktree):
     start = time.monotonic()
-    res = subprocess.run(["bash", str(CHECKS)], cwd=worktree, capture_output=True, text=True)
+    res = subprocess.run([bash(), str(CHECKS)], cwd=worktree, capture_output=True, text=True)
     return res.returncode, res.stdout + res.stderr, int(time.monotonic() - start)
 
 
