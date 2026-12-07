@@ -39,7 +39,7 @@
     "date": "Wed, 02 Dec 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "SitecoreAI base image release 1.13.3\n",
-    "link": "https://doc.sitecore.com/changelog/sitecoreai/02122026/sitecoreai-base-image-release-1.13.3%0a",
+    "link": "https://doc.sitecore.com/changelog/sitecoreai/02122026/sitecoreai-base-image-release-1.13.3",
     "enclosure": null,
     "summary": "1. SitecoreAI base image release 1.13.3 introduces theme information integration via Experience Edge, improved signal tracking in Edge Connector, and resolves performance issues with dictionary management.  ",
     "impact": "2. This update enhances user experience by providing better theme delivery through APIs and optimizing dictionary operations, ensuring smoother site management and content editing."
@@ -138,7 +138,7 @@
     "date": "Thu, 19 Nov 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "\nSitecoreAI base image release 1.12.21 (hotfix)\n",
-    "link": "https://doc.sitecore.com/changelog/sitecoreai/19112026/%0asitecoreai-base-image-release-1.12.21-(hotfix)%0a",
+    "link": "https://doc.sitecore.com/changelog/sitecoreai/19112026/sitecoreai-base-image-release-1.12.21-(hotfix)",
     "enclosure": null,
     "summary": "1. SitecoreAI base image 1.12.21 (hotfix) resolves a type mismatch issue in Edge queries by changing the metadata ItemType field from string to long.  ",
     "impact": "2. This update enhances compatibility with Elasticsearch, improving data handling and search functionality."
@@ -252,15 +252,6 @@
     "impact": "2. This is significant because it enables teams to enhance their content's visibility to AI tools and identify optimization opportunities, positioning their brand more competitively online."
   },
   {
-    "date": "Thu, 12 Nov 2026 00:00:00 GMT",
-    "product": "SitecoreAI",
-    "title": "Explore AI discoverability with a free Scrunch trial",
-    "link": "https://developers.sitecore.com/changelog/sitecoreai/12112026/explore-ai-discoverability-with-a-free-scrunch-trial",
-    "enclosure": "https://media.sitecorecloud.io/api/media/v2/delivery/460225bb-ee52-473a-0712-08de2910c970/e168d96f-5caf-4473-8337-1c1d30a08e19?transform=true",
-    "summary": "**Summary:** SitecoreAI organizations can now access a free trial of Scrunch, enabling them to explore AI discoverability features without setup.  ",
-    "impact": "**Why it matters:** This trial allows teams to gain insights into AI visibility, identify content improvement opportunities, and implement recommendations to enhance their brand’s presence in AI-generated content."
-  },
-  {
     "date": "Wed, 11 Nov 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "New document indexing capabilities for site sources in SitecoreAI",
@@ -270,15 +261,6 @@
     "impact": "2. This update improves document discoverability and indexing flexibility, enabling better search functionality and metadata mapping for improved content management."
   },
   {
-    "date": "Wed, 11 Nov 2026 00:00:00 GMT",
-    "product": "SitecoreAI",
-    "title": "New document indexing capabilities for site sources in SitecoreAI",
-    "link": "https://developers.sitecore.com/changelog/sitecoreai/11112026/new-document-indexing-capabilities-for-site-sources-in-sitecoreai",
-    "enclosure": "https://media.sitecorecloud.io/api/media/v2/delivery/460225bb-ee52-473a-0712-08de2910c970/ec289920-60b1-49b6-aa81-dcf5af6bc977?transform=true",
-    "summary": "1. SitecoreAI introduces enhanced document indexing through anchor indexing, allowing linked documents on crawled webpages to be indexed as searchable items with customizable rules.  ",
-    "impact": "2. This update improves document discoverability and metadata mapping, making content management more efficient for users."
-  },
-  {
     "date": "Tue, 10 Nov 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "New endpoints for managing content item versions with the Content Items API",
@@ -286,15 +268,6 @@
     "enclosure": null,
     "summary": "1. Sitecore now offers new API endpoints for programmatically managing content item versions, allowing users to create, delete, and list versions.  ",
     "impact": "2. This functionality enhances content management efficiency by enabling automated workflows and integrations, reducing the need for manual version control.  "
-  },
-  {
-    "date": "Tue, 10 Nov 2026 00:00:00 GMT",
-    "product": "SitecoreAI",
-    "title": "New endpoints for managing content item versions with the Content Items API",
-    "link": "https://developers.sitecore.com/changelog/sitecoreai/10112026/new-endpoints-for-managing-content-item-versions-with-the-content-items-api",
-    "enclosure": null,
-    "summary": "1. Summary: Sitecore introduces new endpoints in the Content Items API for managing content item versions, allowing for programmatic creation, deletion, and retrieval of versions.  ",
-    "impact": "2. Why it matters: These enhancements enable more streamlined integrations and automation in content management, improving efficiency and control over content lifecycle processes."
   },
   {
     "date": "Mon, 09 Nov 2026 00:00:00 GMT",
@@ -738,15 +711,6 @@
     "impact": "2. This shift streamlines workflows, improving authoring efficiency and user experience for managing content within SitecoreAI."
   },
   {
-    "date": "Tue, 22 Sep 2026 00:00:00 GMT",
-    "product": "SitecoreAI",
-    "title": "Explorer has been officially deprecated and Page builder Content mode is now the supported experience in SitecoreAI\n\n",
-    "link": "https://developers.sitecore.com/changelog/sitecoreai/22092026/explorer-has-been-officially-deprecated-and-page-builder-content-mode-is-now-the-supported-experience-in-sitecoreai%0a%0a",
-    "enclosure": "https://media.sitecorecloud.io/api/media/v2/delivery/460225bb-ee52-473a-0712-08de2910c970/419974ed-3faf-48b1-980d-ba86453475ff?transform=true",
-    "summary": "1. SitecoreAI's Explorer app has been deprecated, and Content mode in Page builder is now the primary content creation and discovery tool.  ",
-    "impact": "2. This change enhances user experience by streamlining content authoring and navigation, ultimately improving efficiency for everyday tasks."
-  },
-  {
     "date": "Mon, 21 Sep 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "SitecoreAI base image release 1.9.20 (hotfix)",
@@ -1038,7 +1002,7 @@
     "date": "Wed, 12 Aug 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "Action required: SitecoreAI LTSC2019 base image deprecation\n",
-    "link": "https://developers.sitecore.com/changelog/sitecoreai/12082026/action-required%3a-sitecoreai-ltsc2019-base-image-deprecation%0a",
+    "link": "https://developers.sitecore.com/changelog/sitecoreai/12082026/action-required%3a-sitecoreai-ltsc2019-base-image-deprecation",
     "enclosure": null,
     "summary": "1. Sitecore is deprecating support for LTSC2019-based container images, encouraging users to migrate to LTSC2022 or LTSC2025 for ongoing security and updates.  ",
     "impact": "2. This matters because continuing to use unsupported images may expose customers to security vulnerabilities and lack maintenance after September 2026.  "
@@ -1587,7 +1551,7 @@
     "date": "Wed, 10 Jun 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "Effective October 1, 2026, Explorer will be officially deprecated and Page builder Content mode will be the supported experience in SitecoreAI.\n\n",
-    "link": "https://developers.sitecore.com/changelog/sitecoreai/10062026/effective-october-1%2c-2026%2c-explorer-will-be-officially-deprecated-and-page-builder-content-mode-will-be-the-supported-experience-in-sitecoreai.%0a%0a",
+    "link": "https://developers.sitecore.com/changelog/sitecoreai/10062026/effective-october-1%2c-2026%2c-explorer-will-be-officially-deprecated-and-page-builder-content-mode-will-be-the-supported-experience-in-sitecoreai.",
     "enclosure": null,
     "summary": "1. Summary: Explorer will be deprecated as of October 1, 2026, with the Page Builder's Content mode becoming the primary tool for content creation and management in SitecoreAI.  ",
     "impact": "2. Why it matters: This shift enhances user experience by streamlining content workflows, promoting faster authoring, and simplifying navigation, ultimately improving efficiency for content authors."
@@ -2025,15 +1989,6 @@
     "impact": "2. This initiative promotes community engagement and empowers users to influence the direction of Sitecore product offerings."
   },
   {
-    "date": "Thu, 09 Apr 2026 00:00:00 GMT",
-    "product": "SitecoreAI",
-    "title": "Share your Marketplace app ideas and upvote your favorites",
-    "link": "https://developers.sitecore.com//changelog/marketplace/09042026/share-your-marketplace-app-ideas-and-upvote-your-favorites",
-    "enclosure": "https://media.sitecorecloud.io/api/media/v2/delivery/460225bb-ee52-473a-0712-08de2910c970/31247c2c-c1e7-4837-8209-e533f28d5523?transform=true",
-    "summary": "**Summary:** Sitecore's Marketplace enables community members to propose and upvote app ideas, allowing teams to influence future developments.  ",
-    "impact": "**Why it matters:** This initiative fosters collaboration and ensures that the most desired solutions are prioritized, enhancing the overall Sitecore ecosystem."
-  },
-  {
     "date": "Fri, 03 Apr 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "Resolved issues in Content Hub for April 3, 2026",
@@ -2061,33 +2016,6 @@
     "impact": "2. This update streamlines content creation for users, ensuring better compliance with accessibility standards and improved search engine visibility."
   },
   {
-    "date": "Fri, 03 Apr 2026 00:00:00 GMT",
-    "product": "SitecoreAI",
-    "title": "Resolved issues in Content Hub for April 3, 2026",
-    "link": "https://developers.sitecore.com//changelog/content-hub/03042026/resolved-issues-in-content-hub-for-april-3%2c-2026",
-    "enclosure": null,
-    "summary": "1. The April 3, 2026 update for Sitecore Content Hub resolves several validation errors and improves serialization and duplicate detection functionalities.  ",
-    "impact": "2. These fixes enhance user experience by ensuring accurate data handling and permissions, streamlining entity management and visualization settings."
-  },
-  {
-    "date": "Fri, 03 Apr 2026 00:00:00 GMT",
-    "product": "SitecoreAI",
-    "title": "All import jobs now automatically include a backup package",
-    "link": "https://developers.sitecore.com//changelog/content-hub/03042026/all-import-jobs-now-automatically-include-a-backup-package",
-    "enclosure": null,
-    "summary": "1. All import jobs in Sitecore now automatically generate a backup package for consistent recovery options.  ",
-    "impact": "2. This enhancement ensures better data safety and simplifies recovery processes by eliminating dependency on version discrepancies between source and target environments."
-  },
-  {
-    "date": "Fri, 03 Apr 2026 00:00:00 GMT",
-    "product": "SitecoreAI",
-    "title": "AI-assisted field-level text generation",
-    "link": "https://developers.sitecore.com//changelog/content-hub/03042026/ai-assisted-field-level-text-generation",
-    "enclosure": null,
-    "summary": "1. Sitecore introduces AI-assisted generation of alt text for images to enhance accessibility and SEO.  ",
-    "impact": "2. This feature improves user experience and search visibility, making content more inclusive and discoverable."
-  },
-  {
     "date": "Wed, 01 Apr 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "Improvements and resolved issues in the Page builder",
@@ -2095,15 +2023,6 @@
     "enclosure": "https://media.sitecorecloud.io/api/media/v2/delivery/460225bb-ee52-473a-0712-08de2910c970/5e226c0e-a398-4391-9043-f58ccc790242?transform=true",
     "summary": "1. The latest Page builder update enhances user experience by allowing authors to rename content items directly in the UI, access the SitecoreAI changelog, and edit items in Link lists, while also improving performance and addressing existing issues.  ",
     "impact": "2. These improvements streamline content management for authors and enhance efficiency, ultimately supporting better content organization and faster performance in the Page builder."
-  },
-  {
-    "date": "Wed, 01 Apr 2026 00:00:00 GMT",
-    "product": "SitecoreAI",
-    "title": "Improvements and resolved issues in the Page builder",
-    "link": "https://developers.sitecore.com//changelog/sitecoreai/01042026/improvements-and-resolved-issues-in-the-page-builder",
-    "enclosure": "https://media.sitecorecloud.io/api/media/v2/delivery/460225bb-ee52-473a-0712-08de2910c970/5e226c0e-a398-4391-9043-f58ccc790242?transform=true",
-    "summary": "1. The Page builder update enhances user experience with direct content item renaming, a quick link to SitecoreAI changelog, improved editing options, and faster creation from templates, alongside several fixes.  ",
-    "impact": "2. These improvements streamline content management for authors, enhance usability, and boost performance, ultimately leading to a more efficient workflow within Sitecore."
   },
   {
     "date": "Tue, 31 Mar 2026 00:00:00 GMT",
@@ -2133,125 +2052,10 @@
     "impact": "**Why it matters:** These updates optimize system performance and troubleshooting, ensuring smoother content management operations and better resource utilization for users."
   },
   {
-    "date": "Tue, 31 Mar 2026 00:00:00 GMT",
-    "product": "SitecoreAI",
-    "title": "Introducing profiles",
-    "link": "https://developers.sitecore.com//changelog/sitecoreai/31032026/introducing-profiles",
-    "summary": "1. SitecoreAI now introduces Profiles, allowing users to explore site visitor data with detailed insights like heatmaps and session analytics.  ",
-    "impact": "2. This feature enhances audience understanding and personalization efforts by providing actionable insights from visitor data, aiding marketing analysts and administrators in optimizing customer journeys.",
-    "enclosure": "https://media.sitecorecloud.io/api/media/v2/delivery/460225bb-ee52-473a-0712-08de2910c970/0b3ab37e-4614-4754-b6f8-0ad82377bf66?transform=true"
-  },
-  {
-    "date": "Tue, 31 Mar 2026 00:00:00 GMT",
-    "product": "SitecoreAI",
-    "title": "JSS 22.12 released with Next.js 16, agent skills, and more",
-    "link": "https://developers.sitecore.com//changelog/sitecoreai/31032026/jss-22.12-released-with-next.js-16%2c-agent-skills%2c-and-more",
-    "summary": "1. JSS 22.12 introduces Next.js 16, agent skills, and significant updates including ESLint v9 and AI coding assistance, along with important bug fixes and breaking changes.  ",
-    "impact": "2. This release enhances functionality and modernizes the framework, making it essential for developers to follow upgrade guides for a smooth transition."
-  },
-  {
-    "date": "Tue, 31 Mar 2026 00:00:00 GMT",
-    "product": "SitecoreAI",
-    "title": "SitecoreAI base image release 1.6.1483",
-    "link": "https://developers.sitecore.com//changelog/sitecoreai/31032026/sitecoreai-base-image-release-1.6.1483",
-    "summary": "**Summary**: SitecoreAI base image 1.6.1483 optimizes memory usage, enhances CMP import performance, and improves cache clearing logging, addressing several defects and inefficiencies in prior versions.",
-    "impact": "**Why it matters**: These updates enhance overall system efficiency, reduce latency, and improve troubleshooting capabilities, leading to a more reliable and performant Sitecore experience for users."
-  },
-  {
-    "date": "Mon, 30 Mar 2026 00:00:00 GMT",
-    "product": "SitecoreAI",
-    "title": "More customizable agents, spaces, and content workflows",
-    "link": "https://developers.sitecore.com/[object Object]",
-    "enclosure": null,
-    "summary": "**Summary:** The March release of Agentic Studio enhances content workflows by allowing more customizable agents and streamlined management of items and processes. ",
-    "impact": "**Why it matters:** This update increases efficiency and flexibility in content generation and management, enabling users to tailor workflows and utilize agents in more complex, organized ways."
-  },
-  {
-    "date": "Mon, 30 Mar 2026 00:00:00 GMT",
-    "product": "SitecoreAI",
-    "title": "More customizable agents, spaces, and content workflows",
-    "link": "https://developers.sitecore.com/[object Object]",
-    "enclosure": null,
-    "summary": "**Summary:** The March release of Agentic Studio enhances content workflows by allowing more customizable agents and streamlined management of items and processes. ",
-    "impact": "**Why it matters:** This update increases efficiency and flexibility in content generation and management, enabling users to tailor workflows and utilize agents in more complex, organized ways."
-  },
-  {
-    "date": "Mon, 30 Mar 2026 00:00:00 GMT",
-    "product": "SitecoreAI",
-    "title": "More customizable agents, spaces, and content workflows",
-    "link": "https://developers.sitecore.com/[object Object]",
-    "enclosure": null,
-    "summary": "**Summary:** The March release of Agentic Studio enhances content workflows by allowing more customizable agents and streamlined management of items and processes. ",
-    "impact": "**Why it matters:** This update increases efficiency and flexibility in content generation and management, enabling users to tailor workflows and utilize agents in more complex, organized ways."
-  },
-  {
-    "date": "Mon, 30 Mar 2026 00:00:00 GMT",
-    "product": "SitecoreAI",
-    "title": "More customizable agents, spaces, and content workflows",
-    "link": "https://developers.sitecore.com/[object Object]",
-    "enclosure": null,
-    "summary": "**Summary:** The March release of Agentic Studio enhances content workflows by allowing more customizable agents and streamlined management of items and processes. ",
-    "impact": "**Why it matters:** This update increases efficiency and flexibility in content generation and management, enabling users to tailor workflows and utilize agents in more complex, organized ways."
-  },
-  {
-    "date": "Mon, 30 Mar 2026 00:00:00 GMT",
-    "product": "SitecoreAI",
-    "title": "More customizable agents, spaces, and content workflows",
-    "link": "https://developers.sitecore.com/[object Object]",
-    "enclosure": null,
-    "summary": "**Summary:** The March release of Agentic Studio enhances content workflows by allowing more customizable agents and streamlined management of items and processes. ",
-    "impact": "**Why it matters:** This update increases efficiency and flexibility in content generation and management, enabling users to tailor workflows and utilize agents in more complex, organized ways."
-  },
-  {
-    "date": "Mon, 30 Mar 2026 00:00:00 GMT",
-    "product": "SitecoreAI",
-    "title": "More customizable agents, spaces, and content workflows",
-    "link": "https://developers.sitecore.com/[object Object]",
-    "enclosure": null,
-    "summary": "**Summary:** The March release of Agentic Studio enhances content workflows by allowing more customizable agents and streamlined management of items and processes. ",
-    "impact": "**Why it matters:** This update increases efficiency and flexibility in content generation and management, enabling users to tailor workflows and utilize agents in more complex, organized ways."
-  },
-  {
-    "date": "Mon, 30 Mar 2026 00:00:00 GMT",
-    "product": "SitecoreAI",
-    "title": "More customizable agents, spaces, and content workflows",
-    "link": "https://developers.sitecore.com/[object Object]",
-    "enclosure": null,
-    "summary": "**Summary:** The March release of Agentic Studio enhances content workflows by allowing more customizable agents and streamlined management of items and processes. ",
-    "impact": "**Why it matters:** This update increases efficiency and flexibility in content generation and management, enabling users to tailor workflows and utilize agents in more complex, organized ways."
-  },
-  {
-    "date": "Mon, 30 Mar 2026 00:00:00 GMT",
-    "product": "SitecoreAI",
-    "title": "More customizable agents, spaces, and content workflows",
-    "link": "https://developers.sitecore.com/[object Object]",
-    "enclosure": null,
-    "summary": "**Summary:** The March release of Agentic Studio enhances content workflows by allowing more customizable agents and streamlined management of items and processes. ",
-    "impact": "**Why it matters:** This update increases efficiency and flexibility in content generation and management, enabling users to tailor workflows and utilize agents in more complex, organized ways."
-  },
-  {
-    "date": "Mon, 30 Mar 2026 00:00:00 GMT",
-    "product": "SitecoreAI",
-    "title": "More customizable agents, spaces, and content workflows",
-    "link": "https://developers.sitecore.com/[object Object]",
-    "enclosure": null,
-    "summary": "**Summary:** The March release of Agentic Studio enhances content workflows by allowing more customizable agents and streamlined management of items and processes. ",
-    "impact": "**Why it matters:** This update increases efficiency and flexibility in content generation and management, enabling users to tailor workflows and utilize agents in more complex, organized ways."
-  },
-  {
-    "date": "Mon, 30 Mar 2026 00:00:00 GMT",
-    "product": "SitecoreAI",
-    "title": "More customizable agents, spaces, and content workflows",
-    "link": "https://developers.sitecore.com/[object Object]",
-    "enclosure": null,
-    "summary": "**Summary:** The March release of Agentic Studio enhances content workflows by allowing more customizable agents and streamlined management of items and processes. ",
-    "impact": "**Why it matters:** This update increases efficiency and flexibility in content generation and management, enabling users to tailor workflows and utilize agents in more complex, organized ways."
-  },
-  {
     "date": "Mon, 30 Mar 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "Marketer MCP tool name updates",
-    "link": "https://developers.sitecore.com//changelog/sitecoreai/30032026/marketer-mcp-tool-name-updates",
+    "link": "https://developers.sitecore.com/changelog/sitecoreai/30032026/marketer-mcp-tool-name-updates",
     "summary": "1. Sitecore has updated Marketer MCP tool names to 60 characters or fewer to enhance visibility and usability across MCP clients.  ",
     "impact": "2. This change prevents potential errors from long names and ensures consistent referencing of tools in prompts, improving overall user experience.",
     "enclosure": null
@@ -2260,23 +2064,15 @@
     "date": "Mon, 30 Mar 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "More customizable agents, spaces, and content workflows",
-    "link": "https://developers.sitecore.com//changelog/sitecoreai/30032026/more-customizable-agents%2c-spaces%2c-and-content-workflows",
+    "link": "https://developers.sitecore.com/changelog/sitecoreai/30032026/more-customizable-agents%2c-spaces%2c-and-content-workflows",
     "summary": "1. The March release of Agentic Studio enhances customization and scalability of content workflows with improved agent functionality, enabling users to build and configure agents for complex tasks and datasets.  ",
     "impact": "2. This update matters as it empowers users to work more efficiently with content, facilitating bulk operations and integration of various tools and APIs, ultimately improving productivity and flexibility in content management."
-  },
-  {
-    "date": "Mon, 30 Mar 2026 00:00:00 GMT",
-    "product": "SitecoreAI",
-    "title": "Marketer MCP tool name updates\n",
-    "link": "https://developers.sitecore.com//changelog/sitecoreai/30032026/marketer-mcp-tool-name-updates%0a",
-    "summary": "**Summary:** Sitecore has updated several Marketer MCP tool names to meet the 60-character limit, ensuring they remain accessible and functional across MCP environments.  ",
-    "impact": "**Why it matters:** These changes prevent potential errors from longer tool names being filtered out, ensuring reliable references and consistent usage in prompts."
   },
   {
     "date": "Wed, 25 Mar 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "Major update to Sitecore documentation: new platform and improved experience",
-    "link": "https://developers.sitecore.com//changelog/sitecoreai/25032026/major-update-to-sitecore-documentation%3a-new-platform-and-improved-experience",
+    "link": "https://developers.sitecore.com/changelog/sitecoreai/25032026/major-update-to-sitecore-documentation%3a-new-platform-and-improved-experience",
     "summary": "1. Sitecore has launched a major update to its documentation, featuring a Markdown-based platform with enhanced viewing options and a modernized user interface.  ",
     "impact": "2. This update significantly improves the documentation experience, offering flexibility for future AI integration and a more user-friendly navigation and reading environment.",
     "enclosure": "https://media.sitecorecloud.io/api/media/v2/delivery/460225bb-ee52-473a-0712-08de2910c970/bab7e2aa-6224-4c13-9af5-47dca5bef07b?transform=true"
@@ -2285,7 +2081,7 @@
     "date": "Fri, 20 Mar 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "Resolved issues in Content Hub for March 20, 2026",
-    "link": "https://developers.sitecore.com//changelog/content-hub/20032026/resolved-issues-in-content-hub-for-march-20%2c-2026",
+    "link": "https://developers.sitecore.com/changelog/content-hub/20032026/resolved-issues-in-content-hub-for-march-20%2c-2026",
     "summary": "1. Sitecore's March 20, 2026 update for Content Hub resolves several issues, including import errors, resource inefficiencies, filter inaccuracies, and improves overall functionality with clearer warnings and enhanced features. ",
     "impact": "2. These fixes enhance user experience by ensuring smoother data imports, accurate reporting, and reliable workflows, ultimately increasing efficiency and reliability in managing content."
   },
@@ -2293,7 +2089,7 @@
     "date": "Fri, 20 Mar 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "Soft delete assets in Scripting and Web Client SDKs",
-    "link": "https://developers.sitecore.com//changelog/content-hub/20032026/soft-delete-assets-in-scripting-and-web-client-sdks",
+    "link": "https://developers.sitecore.com/changelog/content-hub/20032026/soft-delete-assets-in-scripting-and-web-client-sdks",
     "summary": "1. Sitecore now allows soft deletion of assets via the Scripting and Web Client SDKs, enabling easy restoration through new methods in the FinalLifeCycleManager.  ",
     "impact": "2. This update enhances asset management by offering a reversible deletion process, reducing the risk of permanent loss."
   },
@@ -2301,7 +2097,7 @@
     "date": "Fri, 20 Mar 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "The Downloads page has been migrated to React",
-    "link": "https://developers.sitecore.com//changelog/content-hub/20032026/the-downloads-page-has-been-migrated-to-react",
+    "link": "https://developers.sitecore.com/changelog/content-hub/20032026/the-downloads-page-has-been-migrated-to-react",
     "summary": "1. The Downloads page has been updated to React for improved reliability and maintainability, with Targets and Status columns now displayed as tags.  ",
     "impact": "2. This migration enhances user experience and simplifies future updates, ensuring better performance and easier management of download content.",
     "enclosure": "https://media.sitecorecloud.io/api/media/v2/delivery/460225bb-ee52-473a-0712-08de2910c970/6f40cd70-02d4-4fce-94a6-192b8bd2c6a7?transform=true"
@@ -2310,7 +2106,7 @@
     "date": "Fri, 20 Mar 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "Link rel and target attributes are now configurable in asset rich text fields",
-    "link": "https://developers.sitecore.com//changelog/content-hub/20032026/link-rel-and-target-attributes-are-now-configurable-in-asset-rich-text-fields",
+    "link": "https://developers.sitecore.com/changelog/content-hub/20032026/link-rel-and-target-attributes-are-now-configurable-in-asset-rich-text-fields",
     "summary": "1. Sitecore now allows configuration of link rel and target attributes in asset rich text fields.  ",
     "impact": "2. This enhancement improves SEO, security, and user experience by providing greater flexibility in link management."
   },
@@ -2318,7 +2114,7 @@
     "date": "Fri, 20 Mar 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "Table headers are now sticky in the table view",
-    "link": "https://developers.sitecore.com//changelog/content-hub/20032026/table-headers-are-now-sticky-in-the-table-view",
+    "link": "https://developers.sitecore.com/changelog/content-hub/20032026/table-headers-are-now-sticky-in-the-table-view",
     "summary": "1. Column headers in the Search component's table view are now sticky, remaining visible during scrolling.  ",
     "impact": "2. This enhancement improves usability for large datasets, reducing errors and making data review more efficient."
   },
@@ -2326,7 +2122,7 @@
     "date": "Thu, 19 Mar 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "Content SDK v2.0 released - Next.js 16, agent skills, events, tracking, personalization, and more",
-    "link": "https://developers.sitecore.com//changelog/sitecoreai/19032026/content-sdk-v2.0-released---next.js-16%2c-agent-skills%2c-events%2c-tracking%2c-personalization%2c-and-more",
+    "link": "https://developers.sitecore.com/changelog/sitecoreai/19032026/content-sdk-v2.0-released---next.js-16%2c-agent-skills%2c-events%2c-tracking%2c-personalization%2c-and-more",
     "summary": "1. Sitecore's Content SDK v2.0 introduces enhancements like AI integration, a new search package, and upgraded frameworks for better performance and developer experience.  ",
     "impact": "2. These updates empower developers to create more efficient, data-driven applications while simplifying analytics and search functionalities, ultimately enhancing user personalization and engagement."
   },
@@ -2334,7 +2130,7 @@
     "date": "Wed, 18 Mar 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "Solved issues in Design Studio",
-    "link": "https://developers.sitecore.com//changelog/sitecoreai/18032026/solved-issues-in-design-studio",
+    "link": "https://developers.sitecore.com/changelog/sitecoreai/18032026/solved-issues-in-design-studio",
     "summary": "1. The latest Design Studio release resolves issues related to component generation prompts and duplicates in chat history.  ",
     "impact": "2. These fixes enhance user experience by ensuring efficient functionality and reducing confusion in AI interactions."
   },
@@ -2342,7 +2138,7 @@
     "date": "Tue, 17 Mar 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "Enhanced security for public Marketplace apps",
-    "link": "https://developers.sitecore.com//changelog/marketplace/17032026/enhanced-security-for-public-marketplace-apps",
+    "link": "https://developers.sitecore.com/changelog/marketplace/17032026/enhanced-security-for-public-marketplace-apps",
     "summary": "1. Sitecore has introduced enhanced security measures that allow the suspension of public Marketplace apps if they violate policy, with immediate removal from the Marketplace and all associated organizations.  ",
     "impact": "2. This change is significant as it strengthens security and compliance for users and organizations, promoting safer app usage and accountability among developers."
   },
@@ -2350,7 +2146,7 @@
     "date": "Tue, 17 Mar 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "Sitecore AI base image 1.6.1437 (hotfix)",
-    "link": "https://developers.sitecore.com//changelog/sitecoreai/17032026/sitecore-ai-base-image-1.6.1437-(hotfix)",
+    "link": "https://developers.sitecore.com/changelog/sitecoreai/17032026/sitecore-ai-base-image-1.6.1437-(hotfix)",
     "summary": "1. The Sitecore AI base image 1.6.1437 hotfix resolves issues with datasource workflow actions and reverts changes that caused unnecessary publishing of all pages.  ",
     "impact": "2. This update is crucial as it restores proper functionality in the Content Editor, ensuring efficient content management without unintended page publications."
   },
@@ -2358,7 +2154,7 @@
     "date": "Mon, 16 Mar 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "Faster and more accessible site management in Page builder",
-    "link": "https://developers.sitecore.com//changelog/sitecoreai/16032026/faster-and-more-accessible-site-management-in-page-builder",
+    "link": "https://developers.sitecore.com/changelog/sitecoreai/16032026/faster-and-more-accessible-site-management-in-page-builder",
     "summary": "1. The Page builder update enhances site management with faster loading, improved keyboard navigation, and efficient site discovery through paginated site collections.  ",
     "impact": "2. This matters because it significantly boosts usability and accessibility for users, especially those managing multiple sites, making it easier for everyone, including those using assistive technologies."
   },
@@ -2366,7 +2162,7 @@
     "date": "Mon, 16 Mar 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "Unpublish pages to quickly take content offline",
-    "link": "https://developers.sitecore.com//changelog/sitecoreai/16032026/unpublish-pages-to-quickly-take-content-offline",
+    "link": "https://developers.sitecore.com/changelog/sitecoreai/16032026/unpublish-pages-to-quickly-take-content-offline",
     "summary": "1. Sitecore's Page builder now features an Unpublish option, allowing authors to swiftly take pages offline without deletion while preserving all content versions for future use.  ",
     "impact": "2. This enhancement streamlines content management, enabling quicker campaign adjustments and reducing the risk of unintended publishing actions."
   },
@@ -2374,7 +2170,7 @@
     "date": "Mon, 16 Mar 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "Page builder solved issues",
-    "link": "https://developers.sitecore.com//changelog/sitecoreai/16032026/page-builder-solved-issues",
+    "link": "https://developers.sitecore.com/changelog/sitecoreai/16032026/page-builder-solved-issues",
     "summary": "1. The Page builder update addresses issues with the rich text editor's formatting, eliminates duplicate search results in Editor mode, and clarifies language and field-level fallback values.  ",
     "impact": "2. These enhancements improve usability for content authors, streamline content management, and ensure clearer communication of content origins."
   },
@@ -2382,7 +2178,7 @@
     "date": "Fri, 13 Mar 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "PDF file upload support now available in Brand Assistant",
-    "link": "https://developers.sitecore.com//changelog/sitecoreai/13032026/pdf-file-upload-support-now-available-in-brand-assistant",
+    "link": "https://developers.sitecore.com/changelog/sitecoreai/13032026/pdf-file-upload-support-now-available-in-brand-assistant",
     "summary": "1. Brand Assistant now supports PDF file uploads alongside images for enhanced content analysis and generation.  ",
     "impact": "2. This update broadens users' ability to leverage diverse source documents, improving workflows in general queries, brainstorming, and brief generation."
   },
@@ -2390,7 +2186,7 @@
     "date": "Fri, 13 Mar 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "Solved issues in Design Studio",
-    "link": "https://developers.sitecore.com//changelog/sitecoreai/13032026/solved-issues-in-design-studio",
+    "link": "https://developers.sitecore.com/changelog/sitecoreai/13032026/solved-issues-in-design-studio",
     "summary": "1. The latest Design Studio update resolves issues regarding decimal precision, image visibility in incognito mode, component variant display, and improves reCAPTCHA functionality in Sitecore Forms.  ",
     "impact": "2. These fixes enhance user experience and ensure consistent data presentation, reducing errors and improving form submission reliability."
   },
@@ -2398,7 +2194,7 @@
     "date": "Thu, 12 Mar 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "New Marketer MCP tools for brand kits and brief management\n",
-    "link": "https://developers.sitecore.com//changelog/sitecoreai/12032026/new-marketer-mcp-tools-for-brand-kits-and-brief-management%0a",
+    "link": "https://developers.sitecore.com/changelog/sitecoreai/12032026/new-marketer-mcp-tools-for-brand-kits-and-brief-management",
     "summary": "**Summary:** Sitecore's new Marketer MCP tools streamline campaign brief creation by guiding marketers through a conversational flow, integrating brand kits and brief management. ",
     "impact": "**Why it matters:** This enhancement improves efficiency and consistency in campaign planning, enabling faster movement from ideas to actionable briefs while leveraging AI capabilities."
   },
@@ -2406,7 +2202,7 @@
     "date": "Tue, 10 Mar 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "Changes to Message Sender Configuration",
-    "link": "https://developers.sitecore.com//changelog/ordercloud/10032026/changes-to-message-sender-configuration",
+    "link": "https://developers.sitecore.com/changelog/ordercloud/10032026/changes-to-message-sender-configuration",
     "summary": "1. Sitecore has updated the Message Sender configuration to require the use of a Delivery Config for improved reliability and performance, while removing certain attributes like URL and SharedKey. ",
     "impact": "2. This change enhances system efficiency and necessitates updates to any automated processes creating Message Senders, ensuring smoother operations for users."
   },
@@ -2414,7 +2210,7 @@
     "date": "Tue, 10 Mar 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "SitecoreAI base image release 1.6.1437",
-    "link": "https://developers.sitecore.com//changelog/sitecoreai/10032026/sitecoreai-base-image-release-1.6.1437",
+    "link": "https://developers.sitecore.com/changelog/sitecoreai/10032026/sitecoreai-base-image-release-1.6.1437",
     "summary": "1. SitecoreAI base image release 1.6.1437 resolves issues related to unnecessary page publishing, incorrect user access permissions in SXA Toolbox, and retention of the 'updated by' field during migration to SitecoreAI.  ",
     "impact": "2. This update improves system efficiency and user management while ensuring data consistency during migrations, enhancing overall user experience."
   },
@@ -2422,7 +2218,7 @@
     "date": "Mon, 09 Mar 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "Build agentic Marketplace apps by integrating the Marketer MCP",
-    "link": "https://developers.sitecore.com//changelog/marketplace/09032026/build-agentic-marketplace-apps-by-integrating-the-marketer-mcp",
+    "link": "https://developers.sitecore.com/changelog/marketplace/09032026/build-agentic-marketplace-apps-by-integrating-the-marketer-mcp",
     "summary": "1. Summary: Developers can now integrate the Sitecore Marketer MCP into full-stack Marketplace apps, allowing marketers to execute marketing actions via natural language prompts.  ",
     "impact": "2. Why it matters: This feature empowers marketers to efficiently manage and create content using intuitive language-based interactions, enhancing productivity and creativity in content creation."
   },
@@ -2430,7 +2226,7 @@
     "date": "Fri, 06 Mar 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "Resolved issues in Content Hub for March 6, 2026",
-    "link": "https://developers.sitecore.com//changelog/content-hub/06032026/resolved-issues-in-content-hub-for-march-6%2c-2026",
+    "link": "https://developers.sitecore.com/changelog/content-hub/06032026/resolved-issues-in-content-hub-for-march-6%2c-2026",
     "summary": "1. Content Hub updates for March 6, 2026, address various user interface issues, including bug fixes for asset sharing, report accuracy, and browser compatibility. ",
     "impact": "2. These improvements enhance usability and ensure more consistent and reliable user experiences across the platform."
   },
@@ -2438,7 +2234,7 @@
     "date": "Fri, 06 Mar 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "M.Project.Block definition changes are now included in packages",
-    "link": "https://developers.sitecore.com//changelog/content-hub/06032026/m.project.block-definition-changes-are-now-included-in-packages",
+    "link": "https://developers.sitecore.com/changelog/content-hub/06032026/m.project.block-definition-changes-are-now-included-in-packages",
     "summary": "1. M.Project.Block entity definitions are now exported and imported with Sitecore packages.  ",
     "impact": "2. This update enhances package management by ensuring block definitions are consistently included, improving development efficiency."
   },
@@ -2446,7 +2242,7 @@
     "date": "Fri, 06 Mar 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "System insights page security improvement",
-    "link": "https://developers.sitecore.com//changelog/content-hub/06032026/system-insights-page-security-improvement",
+    "link": "https://developers.sitecore.com/changelog/content-hub/06032026/system-insights-page-security-improvement",
     "summary": "1. The System insights page now has independent security settings, separate from the Content effectiveness page.  ",
     "impact": "2. This change enhances security by ensuring that access controls for the System insights page are not automatically influenced by the Content effectiveness page."
   },
@@ -2454,7 +2250,7 @@
     "date": "Fri, 06 Mar 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "Embedding SDK now available for integrating Content Hub asset pickers",
-    "link": "https://developers.sitecore.com//changelog/content-hub/06032026/embedding-sdk-now-available-for-integrating-content-hub-asset-pickers",
+    "link": "https://developers.sitecore.com/changelog/content-hub/06032026/embedding-sdk-now-available-for-integrating-content-hub-asset-pickers",
     "summary": "1. The Content Hub Embedding SDK now enables developers to integrate an asset picker for seamless access to Content Hub assets within external applications.  ",
     "impact": "2. This enhancement improves user experience by allowing users to browse and select assets without disrupting their workflow in other applications."
   },
@@ -2462,7 +2258,7 @@
     "date": "Fri, 06 Mar 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "Resolved issues in Content Hub for 06 Mar 2026",
-    "link": "https://developers.sitecore.com//changelog/content-hub/06032026/resolved-issues-in-content-hub-for-06-mar-2026",
+    "link": "https://developers.sitecore.com/changelog/content-hub/06032026/resolved-issues-in-content-hub-for-06-mar-2026",
     "summary": "**Summary:** The Sitecore update on March 6, 2026, resolves several critical issues, including import job reports incorrectly flagging unchanged scripts, and various UI and functionality bugs in Content Hub.  ",
     "impact": "**Why it matters:** These fixes enhance the user experience by ensuring accurate data representation and optimal performance of Content Hub features, thereby increasing reliability for users."
   },
@@ -2470,7 +2266,7 @@
     "date": "Fri, 06 Mar 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "New Briefs tab in SitecoreAI Campaigns",
-    "link": "https://developers.sitecore.com//changelog/sitecoreai/06032026/new-briefs-tab-in-sitecoreai-campaigns",
+    "link": "https://developers.sitecore.com/changelog/sitecoreai/06032026/new-briefs-tab-in-sitecoreai-campaigns",
     "summary": "1. Sitecore has introduced a new Briefs tab in the Campaigns overview page, enabling centralized access to all associated briefs for efficient navigation and review.  ",
     "impact": "2. This update enhances team collaboration and streamlines campaign management by allowing quick access to key brief information without leaving the Campaigns interface."
   },
@@ -2478,7 +2274,7 @@
     "date": "Fri, 06 Mar 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "Import/Export V2 now includes M.Project.Block definition changes in packages",
-    "link": "https://developers.sitecore.com//changelog/content-hub/06032026/import-export-v2-now-includes-m.project.block-definition-changes-in-packages",
+    "link": "https://developers.sitecore.com/changelog/content-hub/06032026/import-export-v2-now-includes-m.project.block-definition-changes-in-packages",
     "summary": "1. The Import/Export V2 update adds M.Project.Block entity definition support for package export/import.  ",
     "impact": "2. This enhancement streamlines package management by ensuring that essential project block definitions are consistently included during the import/export process."
   },
@@ -2486,7 +2282,7 @@
     "date": "Wed, 04 Mar 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "AI assisted custom conditions in Personalize",
-    "link": "https://developers.sitecore.com//changelog/sitecoreai/04032026/ai-assisted-custom-conditions-in-personalize",
+    "link": "https://developers.sitecore.com/changelog/sitecoreai/04032026/ai-assisted-custom-conditions-in-personalize",
     "summary": "1. Sitecore now allows users to create AI-assisted custom audience conditions in the Personalize mode of the Page Builder, utilizing server-side JavaScript and the AI Code Assistant for enhanced logic building.  ",
     "impact": "2. This update streamlines the process of developing advanced personalization strategies, enabling marketers to craft more effective custom targeting without heavy coding requirements."
   },
@@ -2494,7 +2290,7 @@
     "date": "Tue, 03 Mar 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "Page builder improvements and solved issues",
-    "link": "https://developers.sitecore.com//changelog/sitecoreai/03032026/page-builder-improvements-and-solved-issues",
+    "link": "https://developers.sitecore.com/changelog/sitecoreai/03032026/page-builder-improvements-and-solved-issues",
     "summary": "1. The Page builder update enhances usability with new features for easier path access and language editing, alongside several issue resolutions for improved functionality.  ",
     "impact": "2. These improvements streamline the editing process for content editors, minimizing the need to switch between tools and ensuring better content presentation and resource loading."
   },
@@ -2502,7 +2298,7 @@
     "date": "Fri, 27 Feb 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "Strengthening Agentic studio with configuration, collaboration, and control",
-    "link": "https://developers.sitecore.com//changelog/sitecoreai/27022026/strengthening-agentic-studio-with-configuration%2c-collaboration%2c-and-control",
+    "link": "https://developers.sitecore.com/changelog/sitecoreai/27022026/strengthening-agentic-studio-with-configuration%2c-collaboration%2c-and-control",
     "summary": "1. The February update of Agentic studio enhances usability with improved signals, chat functionalities, collaborative spaces, and agent management capabilities, focusing on clearer workflows and better collaboration tools.  ",
     "impact": "2. These improvements are vital for increasing transparency, reliability, and efficiency in daily operations, ultimately empowering teams to work more effectively and manage workflows with greater clarity."
   },
@@ -2510,7 +2306,7 @@
     "date": "Wed, 25 Feb 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "Content SDK 1.5.0 adds support for Design Studio in App Router–based applications",
-    "link": "https://developers.sitecore.com//changelog/sitecoreai/25022026/content-sdk-1.5.0-adds-support-for-design-studio-in-app-router%e2%80%93based-applications",
+    "link": "https://developers.sitecore.com/changelog/sitecoreai/25022026/content-sdk-1.5.0-adds-support-for-design-studio-in-app-router%e2%80%93based-applications",
     "summary": "1. Content SDK 1.5.0 enhances Design Studio support in App Router applications, introducing a secure preview for server components.  ",
     "impact": "2. This update is significant as it resolves recent rendering issues for AI-generated variants, improving the development experience in Design Studio."
   },
@@ -2518,7 +2314,7 @@
     "date": "Tue, 24 Feb 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "JSS 22.11 released with Preview support in Pages for Angular applications",
-    "link": "https://developers.sitecore.com//changelog/sitecoreai/24022026/jss-22.11-released-with-preview-support-in-pages-for-angular-applications",
+    "link": "https://developers.sitecore.com/changelog/sitecoreai/24022026/jss-22.11-released-with-preview-support-in-pages-for-angular-applications",
     "summary": "1. JSS 22.11 introduces Preview support for Angular applications in SitecoreAI, enabling experience validation within Pages.  ",
     "impact": "2. This update enhances the development workflow by allowing teams to preview changes directly, improving efficiency in validating user experiences."
   },
@@ -2526,7 +2322,7 @@
     "date": "Tue, 24 Feb 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "Dedicated web search tool now available in Brand Assistant",
-    "link": "https://developers.sitecore.com//changelog/sitecoreai/24022026/dedicated-web-search-tool-now-available-in-brand-assistant",
+    "link": "https://developers.sitecore.com/changelog/sitecoreai/24022026/dedicated-web-search-tool-now-available-in-brand-assistant",
     "summary": "1. Sitecore's Brand Assistant now features a dedicated web search tool for quick access to targeted information within conversations.",
     "impact": "2. This enhancement improves user efficiency by allowing focused searches without navigating away from the chat interface, streamlining content creation and management."
   },
@@ -2534,7 +2330,7 @@
     "date": "Tue, 24 Feb 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "Brand Assistant's information sources and writing styles now configurable",
-    "link": "https://developers.sitecore.com//changelog/sitecoreai/24022026/brand-assistant's-information-sources-and-writing-styles-now-configurable",
+    "link": "https://developers.sitecore.com/changelog/sitecoreai/24022026/brand-assistant's-information-sources-and-writing-styles-now-configurable",
     "summary": "1. Sitecore introduces configurable options for the Brand Assistant, allowing teams to tailor writing styles and information sources to align with their brand's voice and objectives.  ",
     "impact": "2. This enhancement empowers users with greater control over content generation, ensuring that outputs are relevant and consistent across different contexts and audiences."
   },
@@ -2542,7 +2338,7 @@
     "date": "Tue, 24 Feb 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "Resolved issue in Content Hub for February 24, 2026",
-    "link": "https://developers.sitecore.com//changelog/content-hub/24022026/resolved-issue-in-content-hub-for-february-24%2c-2026",
+    "link": "https://developers.sitecore.com/changelog/content-hub/24022026/resolved-issue-in-content-hub-for-february-24%2c-2026",
     "summary": "1. Sitecore resolved an issue in Content Hub related to forced script cache updates upon relation changes (MONE-55868).  ",
     "impact": "2. This update enhances the system's efficiency and reliability, ensuring that changes are promptly reflected in the script cache."
   },
@@ -2550,7 +2346,7 @@
     "date": "Mon, 23 Feb 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "Introducing support for AI skills APIs in Marketplace apps",
-    "link": "https://developers.sitecore.com//changelog/marketplace/23022026/introducing-support-for-ai-skills-apis-in-marketplace-apps",
+    "link": "https://developers.sitecore.com/changelog/marketplace/23022026/introducing-support-for-ai-skills-apis-in-marketplace-apps",
     "summary": "**Summary:** Marketplace apps now support the Brand Review REST API, enabling AI-powered content evaluation for on-brand media through SitecoreAI data. ",
     "impact": "**Why it matters:** This feature enhances content consistency for authors, allowing them to ensure compliance with brand guidelines efficiently, ultimately improving the quality of digital assets."
   },
@@ -2558,7 +2354,7 @@
     "date": "Mon, 23 Feb 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "Resolved issue in Content Hub for February 23, 2026",
-    "link": "https://developers.sitecore.com//changelog/content-hub/23022026/resolved-issue-in-content-hub-for-february-23%2c-2026",
+    "link": "https://developers.sitecore.com/changelog/content-hub/23022026/resolved-issue-in-content-hub-for-february-23%2c-2026",
     "summary": "1. The update resolves a script cache issue in Content Hub related to relation changes.  ",
     "impact": "2. This fix ensures smoother content management and improved performance when updating relationships in Sitecore."
   },
@@ -2566,7 +2362,7 @@
     "date": "Mon, 23 Feb 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "SitecoreAI base image 1.6.1405 release",
-    "link": "https://developers.sitecore.com//changelog/sitecoreai/23022026/sitecoreai-base-image-1.6.1405-release",
+    "link": "https://developers.sitecore.com/changelog/sitecoreai/23022026/sitecoreai-base-image-1.6.1405-release",
     "summary": "1. The SitecoreAI base image 1.6.1405 release addresses various issues, including personalization in Edge Preview and media file migration errors.  ",
     "impact": "2. This update enhances system performance and reliability, ensuring improved user experience and smoother project transitions."
   },
@@ -2574,7 +2370,7 @@
     "date": "Fri, 20 Feb 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "Introducing the external asset picker for content",
-    "link": "https://developers.sitecore.com//changelog/content-hub/20022026/introducing-the-external-asset-picker-for-content",
+    "link": "https://developers.sitecore.com/changelog/content-hub/20022026/introducing-the-external-asset-picker-for-content",
     "summary": "1. Sitecore has introduced an external asset picker for the rich text editor, allowing users to insert media from external digital asset management systems (DAM) like Bynder.  ",
     "impact": "2. This enhancement improves content flexibility and accessibility by enabling users to reference and manage assets from various external sources, streamlining content creation processes."
   },
@@ -2582,7 +2378,7 @@
     "date": "Fri, 20 Feb 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "Analytics is now generally available",
-    "link": "https://developers.sitecore.com//changelog/content-hub/20022026/analytics-is-now-generally-available",
+    "link": "https://developers.sitecore.com/changelog/content-hub/20022026/analytics-is-now-generally-available",
     "summary": "1. The Analytics feature has transitioned to general availability, offering insights through the System insights and Content effectiveness pages to track entity performance and link engagement.  ",
     "impact": "2. This update allows users to gain valuable metrics on content performance and entity management, enhancing data-driven decisions and optimizing user engagement strategies."
   },
@@ -2590,7 +2386,7 @@
     "date": "Fri, 20 Feb 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "Resolved issues in Content Hub for 20 Feb 2026",
-    "link": "https://developers.sitecore.com//changelog/content-hub/20022026/resolved-issues-in-content-hub-for-20-feb-2026",
+    "link": "https://developers.sitecore.com/changelog/content-hub/20022026/resolved-issues-in-content-hub-for-20-feb-2026",
     "summary": "1. Sitecore's Content Hub update resolves several issues, including enhancements to validation logic, mass edit functionality, and interface display settings.  ",
     "impact": "2. These fixes improve user experience by ensuring accurate data handling, a consistent layout, and proper rendering, ultimately leading to more efficient content management."
   },
@@ -2598,7 +2394,7 @@
     "date": "Thu, 19 Feb 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "Saving AI generated variants is now easier",
-    "link": "https://developers.sitecore.com//changelog/sitecoreai/19022026/saving-ai-generated-variants-is-now-easier",
+    "link": "https://developers.sitecore.com/changelog/sitecoreai/19022026/saving-ai-generated-variants-is-now-easier",
     "summary": "1. Sitecore has streamlined the process of saving AI-generated variants by allowing users to install them directly into their repository using the Sitecore CLI.  ",
     "impact": "2. This enhancement simplifies and speeds up the workflow, making it more efficient for users to reuse AI-generated content in SitecoreAI."
   },
@@ -2606,7 +2402,7 @@
     "date": "Wed, 18 Feb 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "Enhanced visibility and control for page items and publishing",
-    "link": "https://developers.sitecore.com//changelog/sitecoreai/18022026/enhanced-visibility-and-control-for-page-items-and-publishing",
+    "link": "https://developers.sitecore.com/changelog/sitecoreai/18022026/enhanced-visibility-and-control-for-page-items-and-publishing",
     "summary": "1. Sitecore has enhanced the content tree by allowing users to view and manage referenced items connected to pages, along with offering flexible publishing options.  ",
     "impact": "2. This update improves content oversight and auditing processes while providing greater control over the publishing of related items, streamlining workflow management for users."
   },
@@ -2614,7 +2410,7 @@
     "date": "Mon, 16 Feb 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "Page builder usability improvements and solved issues",
-    "link": "https://developers.sitecore.com//changelog/sitecoreai/16022026/page-builder-usability-improvements-and-solved-issues",
+    "link": "https://developers.sitecore.com/changelog/sitecoreai/16022026/page-builder-usability-improvements-and-solved-issues",
     "summary": "1. The Page builder update enhances usability by displaying available page versions per language and resolves several issues related to permissions and item duplication.  ",
     "impact": "2. These improvements streamline content management for users, ensuring accurate item representation and effective collaboration by maintaining consistent permissions."
   },
@@ -2622,7 +2418,7 @@
     "date": "Wed, 11 Feb 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "Resolved issue in Content Hub for February 11, 2026",
-    "link": "https://developers.sitecore.com//changelog/content-hub/11022026/resolved-issue-in-content-hub-for-february-11%2c-2026",
+    "link": "https://developers.sitecore.com/changelog/content-hub/11022026/resolved-issue-in-content-hub-for-february-11%2c-2026",
     "summary": "1. Sitecore improved stability and performance of Content Hub search indexing in the February 11, 2026 update.  ",
     "impact": "2. This enhancement ensures faster and more reliable content retrieval, benefiting overall user experience and efficiency."
   },
@@ -2630,7 +2426,7 @@
     "date": "Wed, 11 Feb 2026 00:00:00 GMT",
     "product": "Sitecore",
     "title": "Introducing search experiences in SitecoreAI",
-    "link": "https://developers.sitecore.com//changelog/sitecoreai/11022026/introducing-search-experiences-in-sitecoreai",
+    "link": "https://developers.sitecore.com/changelog/sitecoreai/11022026/introducing-search-experiences-in-sitecoreai",
     "summary": "1. SitecoreAI introduces a new configurable search component that allows users to create dynamic search experiences on their websites.  ",
     "impact": "2. This feature enhances content discoverability and presentation, enabling better user engagement and more tailored search results."
   },
@@ -2638,7 +2434,7 @@
     "date": "Wed, 11 Feb 2026 00:00:00 GMT",
     "product": "Sitecore",
     "title": "New features for Conversion optimization",
-    "link": "https://developers.sitecore.com//changelog/sitecoreai/11022026/new-features-for-conversion-optimization",
+    "link": "https://developers.sitecore.com/changelog/sitecoreai/11022026/new-features-for-conversion-optimization",
     "summary": "1. Sitecore's latest update introduces enhancements for conversion optimization, including tailored search experiences, audience targeting through affinities, and new analytics dashboards.  ",
     "impact": "2. These features empower organizations to deliver personalized content, improve user engagement, and gain actionable insights into visitor behavior, ultimately boosting business outcomes."
   },
@@ -2646,7 +2442,7 @@
     "date": "Wed, 11 Feb 2026 00:00:00 GMT",
     "product": "Sitecore",
     "title": "Understand your audience with identity resolution and affinities",
-    "link": "https://developers.sitecore.com//changelog/sitecoreai/11022026/understand-your-audience-with-identity-resolution-and-affinities",
+    "link": "https://developers.sitecore.com/changelog/sitecoreai/11022026/understand-your-audience-with-identity-resolution-and-affinities",
     "summary": "1. SitecoreAI introduces identity resolution and affinities, enabling better audience understanding and more personalized content delivery.  ",
     "impact": "2. This matters because it allows organizations to engage visitors more effectively by leveraging real-time insights into their preferences and behaviors."
   },
@@ -2654,7 +2450,7 @@
     "date": "Wed, 11 Feb 2026 00:00:00 GMT",
     "product": "Sitecore",
     "title": "New Top affinity condition for Personalize audiences",
-    "link": "https://developers.sitecore.com//changelog/sitecoreai/11022026/new-top-affinity-condition-for-personalize-audiences",
+    "link": "https://developers.sitecore.com/changelog/sitecoreai/11022026/new-top-affinity-condition-for-personalize-audiences",
     "summary": "1. Sitecore introduces a new Top affinity condition in the AI Page builder for more precise audience targeting based on visitors' strongest interests.  ",
     "impact": "2. This enhancement allows campaigns to activate content when visitor intent is highest, improving engagement through focused and relevant targeting."
   },
@@ -2662,7 +2458,7 @@
     "date": "Wed, 11 Feb 2026 00:00:00 GMT",
     "product": "Sitecore",
     "title": "Marketplace - Support for the Search Configuration REST API and other API changes in the SDK",
-    "link": "https://developers.sitecore.com//changelog/marketplace/11022026/marketplace---support-for-the-search-configuration-rest-api-and-other-api-changes-in-the-sdk",
+    "link": "https://developers.sitecore.com/changelog/marketplace/11022026/marketplace---support-for-the-search-configuration-rest-api-and-other-api-changes-in-the-sdk",
     "summary": "1. Sitecore has added support for the Search Configuration REST API in Marketplace SDK version 0.4, enabling apps to manage search source configurations effectively.  ",
     "impact": "2. This update enhances the functionality of SitecoreAI APIs, improving how content is indexed and searched, which is crucial for optimizing user search experiences."
   },
@@ -2670,7 +2466,7 @@
     "date": "Tue, 10 Feb 2026 00:00:00 GMT",
     "product": "Sitecore",
     "title": "SitecoreAI base image 1.6.1376 release",
-    "link": "https://developers.sitecore.com//changelog/sitecoreai/10022026/sitecoreai-base-image-1.6.1376-release",
+    "link": "https://developers.sitecore.com/changelog/sitecoreai/10022026/sitecoreai-base-image-1.6.1376-release",
     "summary": "1. SitecoreAI base image 1.6.1376 introduces Allowed Renderings at the Styles parent item level, simplifying style management and ensuring consistency across components while also addressing various bugs.  ",
     "impact": "2. This update enhances user experience by reducing configuration effort and minimizing errors, thereby improving the overall reliability and performance of the Sitecore platform."
   },
@@ -2678,7 +2474,7 @@
     "date": "Mon, 09 Feb 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "Resolved issue in Content Hub for February 9, 2026",
-    "link": "https://developers.sitecore.com//changelog/content-hub/09022026/resolved-issue-in-content-hub-for-february-9%2c-2026",
+    "link": "https://developers.sitecore.com/changelog/content-hub/09022026/resolved-issue-in-content-hub-for-february-9%2c-2026",
     "summary": "1. Sitecore has improved the stability and performance of search indexing in Content Hub as of February 9, 2026.  ",
     "impact": "2. This update enhances user experience by ensuring faster and more reliable search functionality within the Content Hub."
   },
@@ -2686,7 +2482,7 @@
     "date": "Fri, 06 Feb 2026 00:00:00 GMT",
     "product": "Sitecore",
     "title": "Upcoming change to CI Hub asset upload configuration",
-    "link": "https://developers.sitecore.com//changelog/content-hub/06022026/upcoming-change-to-ci-hub-asset-upload-configuration",
+    "link": "https://developers.sitecore.com/changelog/content-hub/06022026/upcoming-change-to-ci-hub-asset-upload-configuration",
     "summary": "1. Sitecore is transitioning asset upload configuration from AssetUploadConfiguration to CiHubAssetUploadConfiguration and will copy current settings to the new entity.  ",
     "impact": "2. This change is important to prevent disruption in asset uploads, but users must update both configurations during the transition period to ensure proper functionality."
   },
@@ -2694,7 +2490,7 @@
     "date": "Fri, 06 Feb 2026 00:00:00 GMT",
     "product": "Sitecore",
     "title": "Introducing the Sitecore Content Hub DAM Connector for Contentful",
-    "link": "https://developers.sitecore.com//changelog/content-hub/06022026/introducing-the-sitecore-content-hub-dam-connector-for-contentful",
+    "link": "https://developers.sitecore.com/changelog/content-hub/06022026/introducing-the-sitecore-content-hub-dam-connector-for-contentful",
     "summary": "1. Sitecore has launched the Content Hub DAM Connector for Contentful, allowing seamless access to approved assets from Content Hub within Contentful.  ",
     "impact": "2. This integration enhances content management by centralizing assets, improving efficiency for authors and editors in their workflow."
   },
@@ -2702,7 +2498,7 @@
     "date": "Fri, 06 Feb 2026 00:00:00 GMT",
     "product": "Sitecore",
     "title": "In-app notifications are now available for more events",
-    "link": "https://developers.sitecore.com//changelog/content-hub/06022026/in-app-notifications-are-now-available-for-more-events",
+    "link": "https://developers.sitecore.com/changelog/content-hub/06022026/in-app-notifications-are-now-available-for-more-events",
     "summary": "1. In-app notifications are now expanded to include events such as completed/failed background jobs and task-related updates for greater flexibility.  ",
     "impact": "2. This enhancement allows users to customize notification preferences, enabling real-time awareness while facilitating later reviews of important events."
   },
@@ -2710,7 +2506,7 @@
     "date": "Fri, 06 Feb 2026 00:00:00 GMT",
     "product": "Sitecore",
     "title": "AI-assisted smart brief generation is now generally available",
-    "link": "https://developers.sitecore.com//changelog/content-hub/06022026/ai-assisted-smart-brief-generation-is-now-generally-available",
+    "link": "https://developers.sitecore.com/changelog/content-hub/06022026/ai-assisted-smart-brief-generation-is-now-generally-available",
     "summary": "1. The AI-assisted smart brief feature has transitioned from beta to general availability, enabling marketers to efficiently create briefs with AI support.  ",
     "impact": "2. This update enhances productivity by allowing for quicker brief creation and improved content relevance, streamlining the marketing process."
   }
