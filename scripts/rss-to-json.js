@@ -1,7 +1,13 @@
 import Parser from "rss-parser";
 import fs from "fs";
 import OpenAI from "openai";
-import { changelogKey, indexByKey, mergeOlderEntries } from "./changelog-key.js";
+import {
+  changelogKey,
+  cleanEntries,
+  indexByKey,
+  mergeOlderEntries,
+  normalizeLink
+} from "./changelog-key.js";
 
 //const parser = new Parser();
 
@@ -40,6 +46,9 @@ if (fs.existsSync(OUTPUT)) {
   }
 }
 
+// Normalize stored links and drop malformed or duplicate entries
+existing = cleanEntries(existing);
+
 
 // Index existing items by changelog path, whatever the host
 const existingMap = indexByKey(existing);
@@ -57,11 +66,25 @@ try {
 
 
 const results = [];
+const resultKeys = new Set();
 let aiCalls = 0;
 
 for (const item of feed.items.slice(0, 30)) {
+  const link = normalizeLink(item.link);
+  if (link === null) {
+    console.warn(
+      `⚠️ Skipping "${item.title}": unresolvable link ${JSON.stringify(item.link)}`
+    );
+    continue;
+  }
+
+  // Same item already added this run → keep only one
+  const key = changelogKey(link);
+  if (resultKeys.has(key)) continue;
+  resultKeys.add(key);
+
   // Already summarized → reuse
-  const reused = existingMap.get(changelogKey(item.link));
+  const reused = existingMap.get(key);
   if (reused) {
     results.push(reused);
     continue;
@@ -92,7 +115,7 @@ Description: ${item.contentSnippet}
     date: item.pubDate,
     product: item.categories?.[0] || "SitecoreAI",
     title: item.title,
-    link: item.link,
+    link: link,
     enclosure: item.enclosure?.url || null,
     summary: lines[0],
     impact: lines[1]
