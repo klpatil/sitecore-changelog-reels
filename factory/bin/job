@@ -280,6 +280,14 @@ def prompt_text(line):
     return " ".join(b.get("text", "") for b in content if isinstance(b, dict))
 
 
+def path_text(s):
+    """Text with paths in one form, so a prompt matches however it spelled the
+    job folder. On Windows a path may use / or \\ and any drive-letter case."""
+    if os.name != "nt":
+        return s
+    return s.replace("\\", "/").lower()
+
+
 def cost_usd(job):
     """API-equivalent cost of every subagent whose prompt names this job's folder.
 
@@ -288,13 +296,13 @@ def cost_usd(job):
     factory prompt starts with `Job folder: <path>`, which ties a transcript to
     its job across sessions.
     """
-    needle = f"Job folder: {job_dir(job['id'])}/"
+    needle = path_text(f"Job folder: {job_dir(job['id']).as_posix()}/")
     prices = CONFIG["prices_usd_per_mtok"]
     total = 0.0
     for path in transcripts_dir().glob("*/subagents/agent-*.jsonl"):
         with path.open() as f:
             first = f.readline()
-            if not first or needle not in prompt_text(first):
+            if not first or needle not in path_text(prompt_text(first)):
                 continue
             usage_by_message = {}
             for line in f:
