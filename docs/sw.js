@@ -2,7 +2,7 @@
 //  Sitecore Changelog Reels — Service Worker
 //  Strategy:
 //    • Static assets  → Cache-first  (fast loads)
-//    • changelog.json → Network-first (fresh data)
+//    • changelog.json, meta.json → Network-first (fresh data)
 //    • Offline        → Serve cache  (full offline support)
 // ─────────────────────────────────────────────
 
@@ -47,9 +47,9 @@ self.addEventListener('fetch', event => {
   // Skip non-GET and cross-origin requests
   if (request.method !== 'GET' || url.origin !== self.location.origin) return;
 
-  // ── changelog.json → Network-first ───────────
+  // ── changelog.json, meta.json → Network-first ─
   // Always try to get fresh data; fall back to cache when offline
-  if (url.pathname.endsWith('changelog.json')) {
+  if (url.pathname.endsWith('changelog.json') || url.pathname.endsWith('meta.json')) {
     event.respondWith(
       fetch(request)
         .then(networkRes => {

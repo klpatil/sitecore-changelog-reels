@@ -4,6 +4,7 @@
 // ─────────────────────────────────────────────
 
 const FEED_URL = './changelog.json';
+const META_URL = './meta.json';
 
 // ── State ─────────────────────────────────────
 const state = {
@@ -635,7 +636,26 @@ feedEl.addEventListener('scroll', dismissHint, { once: true, passive: true });
 // ─────────────────────────────────────────────
 //  Init
 // ─────────────────────────────────────────────
+// Shows "Updated <date>" in the desktop sidebar; stays hidden on any failure
+async function loadMeta() {
+  const el = $('sb-updated');
+  if (!el) return;
+  try {
+    const res = await fetch(META_URL);
+    if (!res.ok) return;
+    const { lastUpdated } = await res.json();
+    if (typeof lastUpdated !== 'string' || !lastUpdated) return;
+    const date = new Date(lastUpdated);
+    if (isNaN(date)) return;
+    el.textContent = 'Updated ' + date.toLocaleDateString(undefined, { month: 'short', day: 'numeric', year: 'numeric' });
+    el.hidden = false;
+  } catch {
+    // meta.json is optional; leave the line hidden
+  }
+}
+
 async function init() {
+  loadMeta();
   showSkeleton();
   try {
     const res = await fetch(FEED_URL);
