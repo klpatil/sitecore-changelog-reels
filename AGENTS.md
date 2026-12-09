@@ -9,6 +9,11 @@ official Sitecore changelog. See `README.md` for the product overview.
   `index.html`, `styles.css`, `app.js`, plus the data it loads:
   `changelog.json` (items with AI summaries) and `meta.json` (`lastUpdated`:
   when the changelog data last changed; `aiCalls`: OpenAI calls that run made).
+  `app.js` reads `meta.json` separately, without blocking the changelog, and
+  shows `lastUpdated` as "Updated <date>" in the desktop sidebar; the line
+  stays hidden if the file or date is missing or invalid. `sw.js` serves
+  `changelog.json` and `meta.json` network-first and everything else
+  cache-first.
 - `scripts/rss-to-json.js`: fetches the Sitecore changelog RSS feed from
   `doc.sitecore.com`, summarizes new items with OpenAI, and writes
   `docs/changelog.json` and `docs/meta.json`. Needs network and
