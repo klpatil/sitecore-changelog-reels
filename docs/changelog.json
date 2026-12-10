@@ -1,5 +1,14 @@
 [
   {
+    "date": "Wed, 09 Dec 2026 00:00:00 GMT",
+    "product": "SitecoreAI",
+    "title": "SitecoreAI base image release 1.14.4",
+    "link": "https://doc.sitecore.com/changelog/sitecoreai/09122026/sitecoreai-base-image-release-1.14.4",
+    "enclosure": null,
+    "summary": "1. The SitecoreAI base image release 1.14.4 disables package creation and enhances security by permanently enabling secure JSON deserialization to prevent vulnerabilities.  ",
+    "impact": "2. These updates improve the system's reliability by addressing webhook validation issues and resolving duplicate key errors, ensuring consistent performance across language versions."
+  },
+  {
     "date": "Thu, 03 Dec 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "Index external content with API crawler sources",
