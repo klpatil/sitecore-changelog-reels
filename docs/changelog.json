@@ -1,5 +1,14 @@
 [
   {
+    "date": "Thu, 10 Dec 2026 00:00:00 GMT",
+    "product": "SitecoreAI",
+    "title": "Page builder improvements and resolved issues",
+    "link": "https://doc.sitecore.com/changelog/sitecoreai/10122026/page-builder-improvements-and-resolved-issues",
+    "enclosure": null,
+    "summary": "1. Summary: The latest Page Builder update enhances usability with improved version management, documentation links for item naming in URLs, and resolves issues related to content item dialogs and text field rendering.  ",
+    "impact": "2. Why it matters: These improvements streamline content management processes and enhance clarity for authors, ensuring smoother workflows and better content publishing."
+  },
+  {
     "date": "Wed, 09 Dec 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "SitecoreAI base image release 1.14.4",
