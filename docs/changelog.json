@@ -1,5 +1,59 @@
 [
   {
+    "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+    "product": "SitecoreAI",
+    "title": "Resolved issues in Content Hub for December 11, 2026",
+    "link": "https://doc.sitecore.com/changelog/content-hub/11122026/resolved-issues-in-content-hub-for-december-11%2c-2026",
+    "enclosure": null,
+    "summary": "**Summary:** The Sitecore Content Hub update on December 11, 2026, resolved multiple issues including localization in package export, navigation settings, and error handling during policy imports and page edits.  ",
+    "impact": "**Why it matters:** These fixes enhance the overall stability and performance of the Content Hub, improving user experience and ensuring seamless content management and localization processes."
+  },
+  {
+    "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+    "product": "SitecoreAI",
+    "title": "New state flow setting to control notifications",
+    "link": "https://doc.sitecore.com/changelog/content-hub/11122026/new-state-flow-setting-to-control-notifications",
+    "enclosure": null,
+    "summary": "1. Sitecore introduces a new setting in the State flow dialog to skip notifications for selected channels.  ",
+    "impact": "2. This enhancement allows for more granular control over notifications, improving user experience by preventing unwanted alerts while maintaining functionality for other state flows."
+  },
+  {
+    "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+    "product": "SitecoreAI",
+    "title": "Public link activation date now includes time",
+    "link": "https://doc.sitecore.com/changelog/content-hub/11122026/public-link-activation-date-now-includes-time",
+    "enclosure": null,
+    "summary": "1. Sitecore now allows users to select a specific time for public link activation during mass edits.  ",
+    "impact": "2. This feature enhances scheduling precision for content visibility, improving user control over link availability."
+  },
+  {
+    "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+    "product": "SitecoreAI",
+    "title": "SitecoreAI base image release 1.14.6",
+    "link": "https://doc.sitecore.com/changelog/sitecoreai/11122026/sitecoreai-base-image-release-1.14.6",
+    "enclosure": null,
+    "summary": "1. SitecoreAI base image release 1.14.6 introduces security enhancements and a fix for page version rendering issues.  ",
+    "impact": "2. This update is crucial for improving security and ensuring accurate content display in SitecoreAI environments."
+  },
+  {
+    "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+    "product": "SitecoreAI",
+    "title": "Introducing SitecoreAI DAM",
+    "link": "https://doc.sitecore.com/changelog/sitecoreai/11122026/introducing-sitecoreai-dam",
+    "enclosure": "https://media.sitecorecloud.io/api/media/v2/delivery/460225bb-ee52-473a-0712-08de2910c970/6ec4c435-5712-49f2-a6e9-0ab4e5b51dd4?transform=true",
+    "summary": "**Summary:** SitecoreAI DAM integrates digital asset management into SitecoreAI, allowing teams to efficiently manage, review, and share assets without leaving the platform.  ",
+    "impact": "**Why it matters:** This streamlined process enhances collaboration and governance, empowering teams to leverage AI for asset organization and accessibility while ensuring compliance with usage rights."
+  },
+  {
+    "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+    "product": "SitecoreAI",
+    "title": "Validation option available for Send to content operation",
+    "link": "https://doc.sitecore.com/changelog/content-hub/11122026/validation-option-available-for-send-to-content-operation",
+    "enclosure": null,
+    "summary": "1. Sitecore introduces a validation option for the \"Send to content\" operation to ensure all mandatory fields are completed before sending assets to DAM.  ",
+    "impact": "2. This enhancement improves data integrity and user experience by preventing incomplete submissions."
+  },
+  {
     "date": "Thu, 10 Dec 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "Page builder improvements and resolved issues",
