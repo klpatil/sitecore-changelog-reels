@@ -1,5 +1,32 @@
 [
   {
+    "date": "Tue, 15 Dec 2026 00:00:00 GMT",
+    "product": "SitecoreAI",
+    "title": "Go beyond AI visibility with market signals",
+    "link": "https://doc.sitecore.com/changelog/sitecoreai/15122026/go-beyond-ai-visibility-with-market-signals",
+    "enclosure": "https://media.sitecorecloud.io/api/media/v2/delivery/460225bb-ee52-473a-0712-08de2910c970/bf7404ea-22bb-45a7-b1de-ddc50ce0376f?transform=true",
+    "summary": "1. Sitecore introduces market signals in MarketingIQ to help organizations identify relevant opportunities beyond AI visibility, emphasizing the importance of setting up brand context for optimal results.  ",
+    "impact": "2. This update enhances companies' ability to track and act on market opportunities, improving marketing strategies and ensuring alignment with brand messaging."
+  },
+  {
+    "date": "Tue, 15 Dec 2026 00:00:00 GMT",
+    "product": "SitecoreAI",
+    "title": "Use MarketingIQ from your AI assistant with MarketingIQ MCP",
+    "link": "https://doc.sitecore.com/changelog/sitecoreai/15122026/use-marketingiq-from-your-ai-assistant-with-marketingiq-mcp",
+    "enclosure": null,
+    "summary": "1. The MarketingIQ MCP update enhances AI assistant capabilities by integrating contextual intelligence and SitecoreAI functionalities, allowing users to describe desired marketing outcomes and receive dynamic support without excessive instruction.  ",
+    "impact": "2. This streamlines marketing processes, improves efficiency, and enables more effective collaboration with AI tools, ultimately enhancing brand management and campaign execution."
+  },
+  {
+    "date": "Tue, 15 Dec 2026 00:00:00 GMT",
+    "product": "SitecoreAI",
+    "title": "Agentic studio powered by MarketingIQ",
+    "link": "https://doc.sitecore.com/changelog/sitecoreai/15122026/agentic-studio-powered-by-marketingiq",
+    "enclosure": null,
+    "summary": "**Summary:** Agentic Studio 2.0 enhances conversational AI in SitecoreAI with improved task management, background processing, and customizable agents, allowing marketers to efficiently coordinate work and generate content. ",
+    "impact": "**Why it matters:** This update streamlines marketing workflows, enabling teams to build tailored solutions and generate consistent, on-brand content more reliably and at scale."
+  },
+  {
     "date": "Fri, 11 Dec 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "Resolved issues in Content Hub for December 11, 2026",
