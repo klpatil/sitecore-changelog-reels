@@ -1,5 +1,14 @@
 [
   {
+    "date": "Wed, 16 Dec 2026 00:00:00 GMT",
+    "product": "SitecoreAI",
+    "title": "Use a federated search source to combine multiple sources in one search experience",
+    "link": "https://doc.sitecore.com/changelog/sitecoreai/16122026/use-a-federated-search-source-to-combine-multiple-sources-in-one-search-experience",
+    "enclosure": "https://media.sitecorecloud.io/api/media/v2/delivery/460225bb-ee52-473a-0712-08de2910c970/b21a3101-09bb-4901-90d3-065d14db5d6c?transform=true",
+    "summary": "1. Sitecore now allows the creation of a federated search source to combine indexed content from multiple sources into a single search experience.  ",
+    "impact": "2. This enhancement enables users to access a wider range of results efficiently, improving site navigation and content discovery."
+  },
+  {
     "date": "Tue, 15 Dec 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "Go beyond AI visibility with market signals",
