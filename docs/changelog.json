@@ -1,5 +1,14 @@
 [
   {
+    "date": "Mon, 21 Dec 2026 00:00:00 GMT",
+    "product": "SitecoreAI",
+    "title": "Resolved issue in Content Hub for December 21, 2026",
+    "link": "https://doc.sitecore.com/changelog/content-hub/21122026/resolved-issue-in-content-hub-for-december-21%2c-2026",
+    "enclosure": null,
+    "summary": "1. Sitecore addressed a bug in Content Hub that prevented users from accepting content drafts due to a setting issue.  ",
+    "impact": "2. This fix enhances usability by ensuring users can seamlessly accept drafts, improving workflow efficiency."
+  },
+  {
     "date": "Wed, 16 Dec 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "Use a federated search source to combine multiple sources in one search experience",
