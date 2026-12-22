@@ -1,5 +1,23 @@
 [
   {
+    "date": "Tue, 22 Dec 2026 00:00:00 GMT",
+    "product": "SitecoreAI",
+    "title": "Build a page from an Excel content sheet in Agentic studio",
+    "link": "https://doc.sitecore.com/changelog/sitecoreai/22122026/build-a-page-from-an-excel-content-sheet-in-agentic-studio",
+    "enclosure": "https://media.sitecorecloud.io/api/media/v2/delivery/460225bb-ee52-473a-0712-08de2910c970/6d77d653-2afd-4455-84c9-bb8cf6c27ed8?transform=true",
+    "summary": "1. Sitecore's Agentic studio version 2.0 now allows users to easily create pages directly from Excel content sheets, streamlining the content import process.  ",
+    "impact": "2. This update enhances efficiency by reducing manual entry and enables users to review and approve page plans before publication, promoting a smoother workflow."
+  },
+  {
+    "date": "Tue, 22 Dec 2026 00:00:00 GMT",
+    "product": "SitecoreAI",
+    "title": "Review agent runs and plan steps in Agentic studio",
+    "link": "https://doc.sitecore.com/changelog/sitecoreai/22122026/review-agent-runs-and-plan-steps-in-agentic-studio",
+    "enclosure": "https://media.sitecorecloud.io/api/media/v2/delivery/460225bb-ee52-473a-0712-08de2910c970/fe1aab9f-3bc3-47a9-b5af-0b56ee0e7626?transform=true",
+    "summary": "1. Sitecore's Agentic studio 2.0 update enhances the review and troubleshooting of agent runs, allowing users to examine individual plan steps and investigate failures more effectively.  ",
+    "impact": "2. This matters because it improves user experience by providing clearer insights into agent operations, facilitating easier problem resolution, and ensuring better collaboration with Sitecore Support."
+  },
+  {
     "date": "Mon, 21 Dec 2026 00:00:00 GMT",
     "product": "SitecoreAI",
     "title": "Resolved issue in Content Hub for December 21, 2026",
